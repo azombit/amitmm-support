@@ -22,6 +22,7 @@
   .dl>*{flex:0 0 240px}
   .dl .col{display:flex;flex-direction:column;gap:8px}
   .dl .btn{margin:0;width:100%;box-sizing:border-box;justify-content:center;white-space:nowrap;padding-inline:16px}
+  .dl .btn.ghost{background:#fff;color:var(--brand2);border:0;box-shadow:0 10px 30px rgba(0,0,0,.25)}
   @media (max-width:560px){.btn.ghost{margin-inline-start:0}.dl>*{flex:1 1 100%}}
   .meta{margin-top:14px;font-size:14px;opacity:.8}
   section{padding:64px 0}

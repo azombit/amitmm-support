@@ -18,7 +18,9 @@
   .btn:hover{transform:translateY(-2px)}
   .btn svg{width:22px;height:22px}
   .btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7);box-shadow:none;margin:10px 0 0;margin-inline-start:10px}
-  @media (max-width:560px){.btn.ghost{margin-inline-start:0}}
+  .dl{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .dl .btn{margin:0}
+  @media (max-width:560px){.btn.ghost{margin-inline-start:0}.dl .btn{flex:1 1 100%;justify-content:center}}
   .meta{margin-top:14px;font-size:14px;opacity:.8}
   section{padding:64px 0}
   h2{font-size:30px;margin:0 0 8px;text-align:center}

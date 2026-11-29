@@ -71,3 +71,5 @@
 .console .meta{color:#aebbd0;margin-top:10px}
 .console .meta a{color:#F5A524}
 @media(max-width:640px){.console{flex-direction:column;text-align:center}}
+.console .pw-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.console .pbtn.ml{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3)}
